@@ -1,11 +1,11 @@
 {
-  "version": "0.1.10",
+  "version": "0.1.11",
   "notes": "",
-  "pub_date": "2026-11-26T13:24:03.467Z",
+  "pub_date": "2026-12-30T09:34:44.203Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRGxnYlN5VXlBM3Q4UnFtWUU0VGpCM3U0VXVZVlJtamlnQTdaendrK05VSHZYVndicVMxemlVVngzQlUzME5PY1dQY3E2YzJDOU1COFBkMmphY283UlhxR1AvbWY1TUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Njk5MjY2CWZpbGU6SW1hZ2UtTWFuYWdlcl8wLjEuMTBfYWFyY2g2NC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjEwCjRocXpkV3hSazZFbUpnME5nR1JQVWxqVGVCelRjNXBGYmpWVThQY01hcE5XT3orWGRBM2RWNEpTUVJtUFFVa1FtaktoN3BheWxuRngwSzZ4cHZ1M0NnPT0K",
-      "url": "https://github.com/edisonaugusthy/MacUtilityKit-Releases/releases/download/image-manager-v0.1.10/Image-Manager_0.1.10_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRGxnYlN5VXlBM3BreDhaL1piNm1JbUpwUmxrVlI2R0t6Mi9SdTVjWkJUL2c1ZVJxZTdacmFBZFM5WHRFTEhGbkFMZFlvK3RpVWJQU0kwOHI5djF5WnFiUkZyVlZXdHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjIzMjc2CWZpbGU6SW1hZ2UtTWFuYWdlcl8wLjEuMTFfYWFyY2g2NC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjExCkF6WVEvZWFuVW1LbnE0U2RoRTBFaFlRaVptYW1GWjlmT3ZsYUNHNkxYRXZHNWpyOS9Zb2U5cHpnVmRkQytENEpTN251YmRpWDhERXJSbThZQkc2MkR3PT0K",
+      "url": "https://github.com/edisonaugusthy/MacUtilityKit-Releases/releases/download/image-manager-v0.1.11/Image-Manager_0.1.11_aarch64.app.tar.gz"
     }
   }
 }
