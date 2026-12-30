@@ -1,11 +1,11 @@
 {
-  "version": "0.8.3",
+  "version": "0.9.0",
   "notes": "",
-  "pub_date": "2026-11-26T12:55:05.770Z",
+  "pub_date": "2026-12-30T09:28:56.614Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOTNlRXEwRUFKc3pHZ3RiM3RrUXREMnU0eng0WjF0WFJMWGc5OHRlYURHb2FMMm9BWllKclZ2Z0NZZUVyaVVIVlhmZjZTWXJkdnpzTWJmSnk4SXV6TkNpTGtkV2hBeFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Njk3Njg0CWZpbGU6SGFyYm9yXzAuOC4zX2FhcmNoNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuOC4zCnpZM1JtazZxUy9XYVBibHJPWk5DRDRyVFBKcXVVSG5RRFJGRUtIREJ2amlkVno5dXJDSkZxRytMS2prSUlYL0VSL0c4MkNWQWIxLzM5czF3L0ZwZkN3PT0K",
-      "url": "https://github.com/edisonaugusthy/MacUtilityKit-Releases/releases/download/harbor-v0.8.3/Harbor_0.8.3_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOTNlRXEwRUFKczM1cmRpWGlzOWZoL2N4SzNua0FxY1A4WkpmOHYySGNQNzFUMkthYW9lVGx6K045WCtaOFNWWU1tOWRMQkpoYW5zcVI2K29yRnZ6M2N0ME1kcmluMWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjIyOTM0CWZpbGU6SGFyYm9yXzAuOS4wX2FhcmNoNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuOS4wCkF4WmhFTXRzSnJCVGJjejJkZWtEOGhhOXNjRWplWXFnVm03WHJLWXV5ODFWcjZnYklFejFjTlFaTUdkYzh4V0FucjdzMjZUT2llLzk0S0tTakRYNURBPT0K",
+      "url": "https://github.com/edisonaugusthy/MacUtilityKit-Releases/releases/download/harbor-v0.9.0/Harbor_0.9.0_aarch64.app.tar.gz"
     }
   }
 }
